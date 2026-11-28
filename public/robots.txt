@@ -1,3 +1,11 @@
-# Allow all crawlers
+# Allow all crawlers.
+#
+# Cloudflare's managed robots.txt adds its own rules in front of this file on
+# the live site: it blocks AI *training* crawlers (ClaudeBot, GPTBot, ...)
+# while AI *search and assistant* crawlers (Claude-SearchBot, Claude-User,
+# OAI-SearchBot, ChatGPT-User) and search engines stay allowed. AI crawlers are
+# deliberately not named here, so the two files never contradict each other.
 User-agent: *
 Allow: /
+
+Sitemap: https://dentalrepic.com/sitemap-index.xml

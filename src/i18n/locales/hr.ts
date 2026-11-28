@@ -49,7 +49,7 @@ export const hr: Translation = {
     meta: {
       title: "Dental Centar Repić | Stomatologija u Trogiru",
       description:
-        "Dental Centar Repić u Trogiru: implantologija, ortodoncija, endodoncija, protetika i estetska dentalna medicina. Besplatan prvi pregled. Nazovite +385 21 796 241.",
+        "Dental Centar Repić u Trogiru, blizu Splita: implantologija, ortodoncija, endodoncija, protetika i estetska dentalna medicina. Besplatan prvi pregled. Nazovite +385 21 796 241.",
     },
     hero: {
       eyebrow: "Dental Centar Repić - Trogir",
@@ -407,6 +407,12 @@ export const hr: Translation = {
       captchaMessage: "Molimo potvrdite da niste robot.",
     },
     mapTitle: "Karta s lokacijom Dental Centra Repić u Trogiru",
+    location: {
+      eyebrow: "Kako do nas",
+      heading: "Stomatolog u Trogiru, blizu Splita",
+      paragraph:
+        "Dental Centar Repić nalazi se na adresi Rimski put 3J u Trogiru, nedaleko od starogradske jezgre pod zaštitom UNESCO-a. Zračna luka Split udaljena je desetak minuta vožnje, a centar Splita oko pola sata, pa nam lako dolaze pacijenti iz Trogira, Čiova, Okruga, Segeta, Marine, Kaštela i Splita, kao i gosti smješteni bilo gdje na splitskoj rivijeri.",
+    },
   },
 
   info: {

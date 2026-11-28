@@ -242,6 +242,8 @@ export interface Translation {
       captchaMessage: string;
     };
     mapTitle: string;
+    /** Where the clinic is and how far it is from Split and nearby places. */
+    location: IntroCopy;
   };
 
   info: {

@@ -49,7 +49,7 @@ export const de: Translation = {
     meta: {
       title: "Dental Centar Repić | Zahnklinik in Trogir, Kroatien",
       description:
-        "Dental Centar Repić in Trogir: Implantologie, Kieferorthopädie, Endodontie, Prothetik und ästhetische Zahnmedizin. Erste Untersuchung kostenlos. Tel. +385 21 796 241.",
+        "Dental Centar Repić in Trogir bei Split: Implantologie, Kieferorthopädie, Endodontie, Prothetik und ästhetische Zahnmedizin. Erste Untersuchung kostenlos. Tel. +385 21 796 241.",
     },
     hero: {
       eyebrow: "Dental Centar Repić - Trogir",
@@ -407,6 +407,12 @@ export const de: Translation = {
       captchaMessage: "Bitte bestätigen Sie, dass Sie kein Roboter sind.",
     },
     mapTitle: "Karte mit dem Standort von Dental Centar Repić in Trogir",
+    location: {
+      eyebrow: "Anfahrt",
+      heading: "Zahnarzt in Trogir, nahe Split",
+      paragraph:
+        "Dental Centar Repić befindet sich am Rimski put 3J in Trogir, nicht weit von der Altstadt, die zum UNESCO-Welterbe gehört. Der Flughafen Split ist mit dem Auto etwa zehn Minuten entfernt, das Zentrum von Split etwa eine halbe Stunde. So erreichen uns Patienten aus Trogir, Čiovo, Okrug, Seget, Marina, Kaštela und Split ebenso leicht wie Urlauber an der gesamten Riviera von Split.",
+    },
   },
 
   info: {

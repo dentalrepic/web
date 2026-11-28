@@ -21,6 +21,7 @@ import type { Locale } from "../../i18n/config";
 import { localizePath, useTranslations } from "../../i18n/utils";
 import { getServiceDetail, getServiceDetails } from "../../i18n/services";
 import type { ServiceDetailSlug } from "../../i18n/types";
+import { absoluteUrl, serviceLd } from "../../data/schema";
 
 interface Props {
   locale: Locale;
@@ -41,6 +42,18 @@ if (!detail) {
 const related = getServiceDetails(locale).filter((entry) => entry.slug !== slug);
 
 const servicesHref = localizePath("/services", locale);
+
+// The treatment as a schema.org Service offered by the clinic, with breadcrumbs.
+const serviceGraph = serviceLd({
+  locale,
+  name: detail.title,
+  description: detail.meta.description,
+  url: absoluteUrl(localizePath(`/services/${slug}`, locale)),
+  homeName: t.brand.name,
+  homeUrl: absoluteUrl(localizePath("/", locale)),
+  servicesName: t.nav.links.find((link) => link.href.startsWith("/services"))?.label ?? t.services.meta.title,
+  servicesUrl: absoluteUrl(servicesHref),
+});
 
 // Structured data for the FAQ block, matching what the FAQ page does.
 const faqLd = detail.faqs?.length
@@ -170,6 +183,7 @@ const faqLd = detail.faqs?.length
       <script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)} />
     )
   }
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(serviceGraph)} />
 
   <BookingBand locale={locale} />
 </Layout>

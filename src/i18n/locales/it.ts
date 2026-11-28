@@ -49,7 +49,7 @@ export const it: Translation = {
     meta: {
       title: "Dental Centar Repić | Studio dentistico a Trogir, Croazia",
       description:
-        "Dental Centar Repić a Trogir: implantologia, ortodonzia, endodonzia, protesi e medicina dentale estetica. Prima visita gratuita. Tel. +385 21 796 241.",
+        "Dental Centar Repić a Trogir, vicino a Spalato: implantologia, ortodonzia, endodonzia, protesi e medicina dentale estetica. Prima visita gratuita. Tel. +385 21 796 241.",
     },
     hero: {
       eyebrow: "Dental Centar Repić - Trogir",
@@ -407,6 +407,12 @@ export const it: Translation = {
       captchaMessage: "Conferma di non essere un robot.",
     },
     mapTitle: "Mappa con la posizione di Dental Centar Repić a Trogir",
+    location: {
+      eyebrow: "Come raggiungerci",
+      heading: "Dentista a Trogir, vicino a Spalato",
+      paragraph:
+        "Dental Centar Repić si trova in Rimski put 3J a Trogir (Traù), a breve distanza dal centro storico, patrimonio UNESCO. L'aeroporto di Spalato dista circa dieci minuti in auto e il centro di Spalato circa mezz'ora: per questo ci raggiungono facilmente pazienti da Trogir, Čiovo, Okrug, Seget, Marina, Kaštela e Spalato, oltre agli ospiti in vacanza lungo tutta la riviera di Spalato.",
+    },
   },
 
   info: {

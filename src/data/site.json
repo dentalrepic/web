@@ -9,13 +9,60 @@
     "phoneHref": "tel:+38521796241",
     "email": "info@dentalrepic.com"
   },
+  "geo": {
+    "latitude": 43.5266,
+    "longitude": 16.2546
+  },
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dental%20Centar%20Repi%C4%87%2C%20Rimski%20put%203J%2C%2021220%20Trogir",
+  "areaServed": [
+    "Trogir",
+    "Čiovo",
+    "Okrug",
+    "Seget",
+    "Kaštela",
+    "Split",
+    "Marina"
+  ],
+  "region": "Splitsko-dalmatinska županija",
+  "languages": [
+    "hr",
+    "en",
+    "de",
+    "it"
+  ],
+  "doctors": [
+    {
+      "name": "Slavica Pejda Repić",
+      "honorificPrefix": "dr. sc.",
+      "specialty": "Orthodontics"
+    },
+    {
+      "name": "Dario Repić",
+      "honorificPrefix": "dr. sc.",
+      "specialty": "Endodontics and restorative dental medicine"
+    },
+    {
+      "name": "Danijela Maleta",
+      "specialty": "General dental medicine"
+    },
+    {
+      "name": "Magdalena Županović",
+      "specialty": "General dental medicine"
+    }
+  ],
   "social": {
     "facebook": "https://www.facebook.com/dentalrepic",
     "instagram": "https://www.instagram.com/dentalrepic/"
   },
   "openingHours": [
     {
-      "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
       "opens": "08:00",
       "closes": "20:00"
     }

@@ -20,7 +20,7 @@ const notFound = t.notFound;
 const suggestions = t.nav.links.filter((link) => link.href !== "/");
 ---
 
-<Layout locale={locale} title={notFound.meta.title} description={notFound.meta.description}>
+<Layout locale={locale} title={notFound.meta.title} description={notFound.meta.description} noindex>
   <section class="min-h-[70vh] flex items-center justify-center px-4 section">
     <div class="max-w-2xl mx-auto text-center">
       <!-- 404 Number -->
