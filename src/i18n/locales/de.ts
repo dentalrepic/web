@@ -135,7 +135,6 @@ export const de: Translation = {
       { name: "Magdalena Županović", role: "Zahnärztin" },
       { name: "Katja Bažoka", role: "Zahnmedizinische Fachangestellte" },
       { name: "Manuela Škrobica", role: "Zahnmedizinische Fachangestellte" },
-      { name: "Ana Papić", role: "Zahnmedizinische Fachangestellte" },
       { name: "Antonela Drnasin", role: "Zahnmedizinische Fachangestellte" },
     ],
     // Patient reviews, translated from the Croatian originals; quoted with permission.

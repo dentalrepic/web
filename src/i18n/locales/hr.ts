@@ -135,7 +135,6 @@ export const hr: Translation = {
       { name: "Magdalena Županović", role: "Dr. med. dent." },
       { name: "Katja Bažoka", role: "Dentalni asistent" },
       { name: "Manuela Škrobica", role: "Dentalni asistent" },
-      { name: "Ana Papić", role: "Dentalni asistent" },
       { name: "Antonela Drnasin", role: "Dentalni asistent" },
     ],
     // Patient reviews, quoted with the patients' permission (Croatian originals).
